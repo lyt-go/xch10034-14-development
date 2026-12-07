@@ -11,6 +11,7 @@ from app.services.cull_disposal import CullDisposalService
 from app.services.epidemic_zone import EpidemicZoneService
 from app.services.quarantine_check import QuarantineCheckService
 from app.services.disinfect_work import DisinfectWorkService
+from app.services.ppe_allocation import PpeAllocationService
 from app.services.monitor_survey import MonitorSurveyService
 from app.services.emergency_supply import EmergencySupplyService
 from app.services.personnel_train import PersonnelTrainService
@@ -31,6 +32,7 @@ SERVICES: dict[str, BaseModuleService] = {
     "epidemic_zone": EpidemicZoneService(),
     "quarantine_check": QuarantineCheckService(),
     "disinfect_work": DisinfectWorkService(),
+    "ppe_allocation": PpeAllocationService(),
     "monitor_survey": MonitorSurveyService(),
     "emergency_supply": EmergencySupplyService(),
     "personnel_train": PersonnelTrainService(),
